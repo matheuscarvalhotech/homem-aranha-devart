@@ -77,13 +77,13 @@ homem-aranha-devart/
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/matheuscarvalhotech/tabela-periodica.git
+git clone https://github.com/matheuscarvalhotech/homem-aranha-devart.git
 ```
 
 2. Acesse a pasta:
 
 ```bash
-cd tabela-periodica
+cd homem-aranha-devart
 ```
 
 3. Abra o arquivo `index.html` no navegador.
