@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=140&section=header&text=Homem%20Aranha%20DEVART&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Projeto%20Conclu%C3%ADdo%20%E2%9C%85&descAlignY=60&descSize=20&descColor=ffffff" width="100%"/>
+
+<br/>
+
+</div>
+
+---
+
 # 🕷️ Homem-Aranha — Um Novo Dia
 
 Landing page inspirada no universo do Homem-Aranha, desenvolvida como projeto prático de front-end durante o DEVART, com foco em composição visual, animações, efeitos de interação e construção de uma experiência imersiva utilizando HTML, CSS e JavaScript.
